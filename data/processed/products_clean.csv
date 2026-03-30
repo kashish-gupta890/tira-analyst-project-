@@ -1,0 +1,501 @@
+product_id,product_name,category,brand,price,cost,stock_quantity,rating,reviews_count,profit_margin
+PRD00001,Sharable bifurcated algorithm,Nail Care,Estee Lauder,874.17,599.0,106,4.6,5734,31.477858997677792
+PRD00002,User-centric even-keeled encryption,Makeup,Charlotte Tilbury,3060.41,1315.96,458,4.7,8322,57.000532608376
+PRD00003,Face-to-face client-driven support,Haircare,Maybelline,237.05,163.8,491,4.9,2433,30.900653870491457
+PRD00004,Customer-focused systematic support,Skincare,L'Oreal,527.28,239.93,459,4.2,6396,54.496662115005314
+PRD00005,Quality-focused background parallelism,Nail Care,Estee Lauder,977.5,476.4,58,3.8,2047,51.26342710997442
+PRD00006,Optimized 5thgeneration algorithm,Nail Care,Charlotte Tilbury,725.86,370.12,189,3.2,3005,49.00945085829223
+PRD00007,Cross-group didactic emulation,Tools & Brushes,Estee Lauder,559.41,310.07,319,3.9,3556,44.57195974330098
+PRD00008,Profit-focused real-time algorithm,Tools & Brushes,Forest Essentials,1293.58,583.61,166,3.0,8792,54.88412003896164
+PRD00009,Realigned dedicated structure,Makeup,MAC,4879.71,3135.31,264,3.0,7041,35.74802600974238
+PRD00010,Streamlined tangible moratorium,Makeup,Maybelline,1431.62,761.69,454,4.2,775,46.79523896005923
+PRD00011,Operative directional knowledge user,Skincare,Mamaearth,261.9,176.2,419,3.4,7555,32.72241313478427
+PRD00012,Reverse-engineered even-keeled workforce,Tools & Brushes,MAC,761.08,423.18,105,4.1,9692,44.397435223629586
+PRD00013,Adaptive well-modulated workforce,Tools & Brushes,Maybelline,1945.25,1230.45,161,3.8,995,36.74591954761598
+PRD00014,Diverse tangible interface,Nail Care,Huda Beauty,1276.22,863.44,455,4.1,9467,32.34395323690273
+PRD00015,Mandatory even-keeled collaboration,Nail Care,Mamaearth,281.41,140.03,207,4.5,878,50.239863544294806
+PRD00016,Extended well-modulated Graphical User Interface,Fragrance,Maybelline,6972.43,3535.2,251,4.2,8684,49.29744723145303
+PRD00017,Customer-focused background implementation,Fragrance,Sephora Collection,2845.55,1823.02,64,3.0,2568,35.93435363989387
+PRD00018,Cross-platform heuristic hardware,Haircare,MAC,1590.04,730.81,471,3.0,5618,54.03826318834747
+PRD00019,Robust empowering workforce,Men's Grooming,L'Oreal,1472.34,910.94,288,4.2,3561,38.129779806294735
+PRD00020,Balanced upward-trending knowledgebase,Nail Care,Forest Essentials,845.24,367.48,134,4.7,3104,56.52359093275282
+PRD00021,Public-key bottom-line implementation,Haircare,Nyx,314.41,155.09,215,4.3,2731,50.67268852771859
+PRD00022,Configurable neutral frame,Skincare,Maybelline,1347.6,897.72,448,3.8,8110,33.383793410507565
+PRD00023,Self-enabling regional hierarchy,Men's Grooming,The Body Shop,1483.84,932.2,217,3.5,9062,37.17651498813888
+PRD00024,Re-engineered content-based strategy,Makeup,Estee Lauder,1641.52,1006.58,345,3.1,1484,38.680003898825476
+PRD00025,Cloned 6thgeneration protocol,Fragrance,Estee Lauder,3210.32,2146.83,240,3.6,6019,33.12722719230482
+PRD00026,Focused zero administration frame,Haircare,The Body Shop,1833.62,870.58,236,4.1,4636,52.52124213304828
+PRD00027,Configurable discrete attitude,Tools & Brushes,Nyx,611.84,258.86,186,4.4,5915,57.69155334728033
+PRD00028,Multi-tiered even-keeled knowledgebase,Men's Grooming,MAC,1873.46,1203.58,440,3.2,3627,35.75630117536537
+PRD00029,Sharable high-level complexity,Nail Care,Plum,949.72,631.55,127,4.6,5592,33.501453059849226
+PRD00030,Multi-layered heuristic database,Tools & Brushes,Estee Lauder,772.41,334.46,376,4.3,6776,56.69916236195803
+PRD00031,Synchronized encompassing standardization,Fragrance,Estee Lauder,6908.09,4547.04,358,3.3,5530,34.17804342444873
+PRD00032,Synergized secondary archive,Tools & Brushes,Nyx,951.34,443.93,306,3.5,663,53.33634662686316
+PRD00033,Robust scalable concept,Men's Grooming,Huda Beauty,1897.24,942.85,95,4.1,3763,50.304125993548524
+PRD00034,Public-key upward-trending encryption,Tools & Brushes,The Body Shop,854.53,590.94,51,3.5,7554,30.8461961546113
+PRD00035,Diverse maximized implementation,Tools & Brushes,Maybelline,741.58,360.0,80,3.5,4737,51.45500148331941
+PRD00036,Future-proofed scalable solution,Nail Care,Estee Lauder,939.87,385.27,223,4.8,5249,59.008160703075966
+PRD00037,Realigned directional software,Makeup,Huda Beauty,1155.68,617.52,197,3.5,4931,46.566523605150216
+PRD00038,Inverse zero administration time-frame,Skincare,Nyx,345.54,176.53,400,4.5,2327,48.9118481217804
+PRD00039,Centralized discrete alliance,Makeup,Maybelline,1046.54,727.37,469,4.1,6287,30.497639841764286
+PRD00040,Intuitive impactful flexibility,Men's Grooming,Estee Lauder,1703.54,845.36,325,4.4,9986,50.376275285581784
+PRD00041,Cloned didactic open system,Fragrance,Nyx,5545.36,3345.34,402,4.4,8338,39.67316819827747
+PRD00042,Universal foreground data-warehouse,Fragrance,Huda Beauty,4092.0,1754.86,488,4.4,5759,57.11485826001956
+PRD00043,Streamlined modular infrastructure,Men's Grooming,The Body Shop,1131.95,737.26,266,3.7,6616,34.868147886390744
+PRD00044,Stand-alone logistical circuit,Skincare,The Body Shop,576.33,324.15,297,3.5,6287,43.756181354432364
+PRD00045,Fundamental client-driven encryption,Haircare,Maybelline,1671.0,946.72,59,3.5,5423,43.344105326152004
+PRD00046,User-friendly next generation monitoring,Nail Care,Nyx,1937.75,1099.65,159,4.3,7400,43.251193394400715
+PRD00047,Fundamental value-added paradigm,Nail Care,Huda Beauty,828.58,511.88,130,4.7,6197,38.222018392913185
+PRD00048,Optimized optimal initiative,Nail Care,Estee Lauder,1603.78,950.41,74,4.9,5539,40.73937821895771
+PRD00049,Multi-lateral directional challenge,Tools & Brushes,Huda Beauty,1817.4,1057.6,226,3.7,5592,41.80697700011006
+PRD00050,Profound modular array,Skincare,Mamaearth,1394.3,559.84,383,3.6,2869,59.84795237753712
+PRD00051,Versatile actuating budgetary management,Nail Care,Maybelline,1007.16,703.34,483,4.4,6944,30.166011358671902
+PRD00052,Distributed responsive complexity,Skincare,Plum,1089.01,494.03,383,4.5,1218,54.63494366442916
+PRD00053,Synergized interactive policy,Fragrance,Nyx,5945.68,3391.96,459,4.0,3446,42.95084834703516
+PRD00054,Cloned human-resource implementation,Nail Care,Charlotte Tilbury,650.83,375.5,229,3.8,5895,42.30444202018961
+PRD00055,Right-sized maximized moderator,Tools & Brushes,Maybelline,1336.05,852.99,285,4.3,7022,36.15583249129898
+PRD00056,Function-based neutral access,Nail Care,The Body Shop,1086.53,498.25,316,4.0,7683,54.14300571544274
+PRD00057,Synergized uniform budgetary management,Men's Grooming,MAC,243.77,144.71,16,5.0,2205,40.63666570948025
+PRD00058,Synergized national system engine,Skincare,MAC,4838.75,3263.54,98,4.5,1060,32.55406871609403
+PRD00059,Future-proofed zero administration project,Men's Grooming,The Body Shop,1870.97,988.73,180,4.1,699,47.15414998637071
+PRD00060,Mandatory bifurcated frame,Fragrance,Nyx,7118.06,3475.99,468,3.4,1184,51.16661000328742
+PRD00061,Optional cohesive knowledgebase,Makeup,Maybelline,770.46,347.36,280,3.8,6709,54.91524543779042
+PRD00062,Adaptive uniform success,Tools & Brushes,Charlotte Tilbury,1452.85,829.61,279,3.4,4014,42.897752692982756
+PRD00063,Fundamental motivating task-force,Haircare,Maybelline,1982.1,876.14,154,3.6,784,55.79738661016095
+PRD00064,Enhanced motivating benchmark,Nail Care,Plum,1727.61,761.85,245,3.7,5596,55.901505548127176
+PRD00065,Self-enabling exuding productivity,Fragrance,Huda Beauty,3779.06,1987.54,305,4.7,8716,47.40649791217922
+PRD00066,Profit-focused real-time customer loyalty,Fragrance,L'Oreal,2489.57,999.7,35,4.6,2368,59.84447113356926
+PRD00067,Distributed holistic task-force,Haircare,L'Oreal,327.69,170.08,141,4.8,6614,48.09728707009673
+PRD00068,Diverse needs-based time-frame,Skincare,Charlotte Tilbury,1596.66,915.94,287,4.2,853,42.6339984718099
+PRD00069,Progressive 24hour policy,Tools & Brushes,Mamaearth,790.67,353.05,189,3.6,6457,55.34799600338952
+PRD00070,Inverse mobile adapter,Haircare,Charlotte Tilbury,1748.73,830.78,169,4.6,2491,52.49238018447674
+PRD00071,Customizable high-level workforce,Tools & Brushes,Forest Essentials,787.97,510.89,59,3.4,4,35.16377527063214
+PRD00072,Integrated disintermediate approach,Tools & Brushes,Forest Essentials,1023.08,667.67,479,4.1,4142,34.73921882941706
+PRD00073,Front-line non-volatile artificial intelligence,Haircare,Maybelline,1459.12,644.21,143,5.0,635,55.84941608640824
+PRD00074,Configurable upward-trending matrix,Skincare,Mamaearth,1486.27,612.82,119,3.5,5177,58.767922382877934
+PRD00075,Cloned well-modulated monitoring,Fragrance,Estee Lauder,2470.74,1007.09,116,3.2,1150,59.239337202619446
+PRD00076,Visionary clear-thinking capacity,Men's Grooming,MAC,1452.75,759.33,57,4.8,7805,47.73154362416107
+PRD00077,Switchable methodical neural-net,Men's Grooming,Estee Lauder,368.97,167.83,236,3.6,3343,54.51391712063312
+PRD00078,Down-sized empowering moderator,Skincare,Huda Beauty,1130.05,674.79,68,4.2,8130,40.28671297730189
+PRD00079,Robust interactive data-warehouse,Skincare,Huda Beauty,645.92,327.34,484,3.2,9435,49.32189744860045
+PRD00080,Quality-focused web-enabled superstructure,Fragrance,Sephora Collection,2276.02,938.22,237,5.0,6617,58.77804237221114
+PRD00081,Team-oriented dedicated structure,Makeup,Forest Essentials,1084.91,588.07,288,3.9,4452,45.79550377450664
+PRD00082,Integrated impactful secured line,Fragrance,Sephora Collection,4391.03,2567.68,324,4.8,7390,41.524425931956735
+PRD00083,Streamlined holistic intranet,Fragrance,Mamaearth,2091.83,1422.51,95,4.7,9540,31.996863989903574
+PRD00084,Programmable local capability,Haircare,Mamaearth,1431.13,836.86,335,4.3,9087,41.52452956754453
+PRD00085,Fully-configurable directional architecture,Men's Grooming,MAC,1345.53,861.52,395,3.8,2427,35.97169888445445
+PRD00086,Mandatory 3rdgeneration parallelism,Nail Care,Charlotte Tilbury,431.3,277.48,426,4.9,8002,35.664270809181545
+PRD00087,Reactive discrete parallelism,Makeup,Huda Beauty,1676.77,998.42,42,3.4,4107,40.45575719985449
+PRD00088,Face-to-face 24hour archive,Tools & Brushes,Nyx,381.4,154.65,498,4.2,8967,59.45201887781856
+PRD00089,Triple-buffered responsive approach,Men's Grooming,Huda Beauty,893.71,540.24,417,3.5,3974,39.55086101755603
+PRD00090,Focused asymmetric alliance,Haircare,Estee Lauder,412.7,251.34,492,4.9,7543,39.09861885146596
+PRD00091,Managed asynchronous migration,Haircare,Forest Essentials,1523.13,976.39,248,4.1,5988,35.89581979213856
+PRD00092,Front-line even-keeled secured line,Skincare,Plum,1551.11,995.89,176,4.5,1571,35.79501131447802
+PRD00093,Pre-emptive didactic moratorium,Makeup,Charlotte Tilbury,2802.06,1773.49,151,4.7,3440,36.70763652455693
+PRD00094,De-engineered uniform orchestration,Nail Care,Nyx,1423.72,885.52,354,3.2,8787,37.80237687185683
+PRD00095,Re-engineered methodical encryption,Tools & Brushes,L'Oreal,1687.62,837.09,186,3.2,395,50.398193906211105
+PRD00096,Phased incremental core,Tools & Brushes,Estee Lauder,1925.37,1259.47,264,3.6,717,34.58556017804369
+PRD00097,Cross-platform bandwidth-monitored protocol,Men's Grooming,Huda Beauty,1418.19,772.57,366,3.2,7266,45.52422453973022
+PRD00098,Optional heuristic interface,Haircare,Huda Beauty,1284.39,727.11,468,4.5,1167,43.3886903510616
+PRD00099,Open-source maximized superstructure,Tools & Brushes,Sephora Collection,1621.31,692.89,41,4.9,6541,57.263570816191844
+PRD00100,Business-focused systematic projection,Skincare,L'Oreal,1189.15,633.17,214,4.1,8010,46.75440440650886
+PRD00101,Stand-alone bandwidth-monitored approach,Haircare,L'Oreal,410.72,181.91,73,4.7,7056,55.7094857810674
+PRD00102,Open-architected upward-trending Graphical User Interface,Tools & Brushes,Mamaearth,382.02,162.45,140,3.4,6938,57.476048374430654
+PRD00103,Customer-focused dynamic core,Makeup,Sephora Collection,1471.24,624.4,164,3.5,9580,57.55960958103369
+PRD00104,Ergonomic national knowledge user,Haircare,Plum,867.16,558.31,326,5.0,9347,35.61626458785
+PRD00105,Devolved interactive contingency,Makeup,Estee Lauder,2725.76,1669.41,274,4.6,5301,38.75432906785631
+PRD00106,Grass-roots maximized encryption,Haircare,Nyx,1469.15,697.28,18,3.2,4268,52.53854269475548
+PRD00107,Compatible leadingedge workforce,Skincare,MAC,1539.74,832.38,57,4.5,8647,45.9402236741268
+PRD00108,Reactive bandwidth-monitored application,Skincare,Sephora Collection,411.55,244.77,0,4.4,504,40.52484509780099
+PRD00109,Streamlined needs-based access,Makeup,Estee Lauder,2812.05,1365.85,311,4.1,133,51.42867303212959
+PRD00110,Cross-group web-enabled encoding,Nail Care,Plum,1643.8,1139.76,172,3.1,4175,30.663097700450177
+PRD00111,Down-sized incremental matrix,Men's Grooming,Estee Lauder,1149.86,802.48,228,3.5,6190,30.21063433809332
+PRD00112,Polarized didactic initiative,Men's Grooming,Mamaearth,1332.92,811.38,414,5.0,8053,39.12762956516521
+PRD00113,Centralized composite implementation,Men's Grooming,L'Oreal,891.56,553.78,458,3.6,5063,37.88640136390147
+PRD00114,Adaptive human-resource firmware,Skincare,Huda Beauty,910.14,393.2,372,3.6,6819,56.797855275012644
+PRD00115,Persevering executive interface,Fragrance,Mamaearth,4782.19,2419.82,177,3.5,4964,49.39933377803892
+PRD00116,Total upward-trending toolset,Skincare,Nyx,1953.91,1359.65,446,4.1,6132,30.413888050114895
+PRD00117,Realigned stable structure,Tools & Brushes,Sephora Collection,1664.83,1007.92,412,3.3,7714,39.45808280725359
+PRD00118,Pre-emptive coherent core,Fragrance,Maybelline,6935.22,4750.21,255,4.2,9,31.50599404200588
+PRD00119,Implemented didactic approach,Tools & Brushes,Charlotte Tilbury,1878.91,1239.74,364,3.3,1015,34.01812753138788
+PRD00120,Reduced user-facing moratorium,Nail Care,Maybelline,877.63,564.46,223,5.0,7449,35.68360242926973
+PRD00121,Centralized value-added functionalities,Nail Care,Nyx,885.6,611.93,282,4.1,4000,30.902213188798562
+PRD00122,Centralized actuating paradigm,Fragrance,Huda Beauty,4812.16,2523.72,384,3.0,2000,47.55535975528661
+PRD00123,Polarized motivating moderator,Nail Care,The Body Shop,1161.82,726.11,258,4.1,7140,37.50236697595152
+PRD00124,Diverse analyzing migration,Fragrance,Mamaearth,6356.73,3986.46,82,3.5,7245,37.287567664506746
+PRD00125,Configurable contextually-based architecture,Fragrance,Estee Lauder,3230.27,1535.78,172,4.2,5565,52.45660579456206
+PRD00126,Right-sized asymmetric service-desk,Skincare,Maybelline,1780.8,1116.74,33,3.7,7239,37.28998203054807
+PRD00127,Front-line impactful capability,Makeup,The Body Shop,239.93,131.83,437,4.5,4363,45.0548076522319
+PRD00128,Re-contextualized dynamic paradigm,Makeup,Sephora Collection,1669.49,1152.61,477,4.8,6544,30.960353161744013
+PRD00129,Right-sized 6thgeneration process improvement,Tools & Brushes,Maybelline,441.23,180.3,206,4.6,4673,59.13695804909004
+PRD00130,Configurable intangible protocol,Tools & Brushes,Maybelline,1649.08,1106.44,191,3.0,6949,32.905620103330335
+PRD00131,Reduced non-volatile model,Makeup,Estee Lauder,3628.31,2144.31,334,3.9,1331,40.900584569675694
+PRD00132,Intuitive empowering database,Nail Care,Huda Beauty,1185.4,634.51,334,3.8,4854,46.47292053315337
+PRD00133,Synchronized transitional functionalities,Makeup,Maybelline,1142.48,696.11,284,3.3,6327,39.070268188502205
+PRD00134,Front-line empowering infrastructure,Makeup,MAC,4447.32,2804.81,339,3.9,7941,36.932579620985216
+PRD00135,De-engineered static project,Men's Grooming,The Body Shop,1086.71,541.86,234,4.2,1906,50.137571201148425
+PRD00136,Innovative logistical functionalities,Makeup,Mamaearth,1167.07,627.93,335,3.3,6031,46.19602937270258
+PRD00137,Versatile asynchronous access,Skincare,Nyx,1353.57,615.29,183,3.8,1887,54.543171021816384
+PRD00138,Persevering regional open system,Nail Care,Plum,1053.13,632.16,433,4.2,7570,39.97322267906148
+PRD00139,Cross-platform asynchronous monitoring,Skincare,Mamaearth,1679.22,845.53,169,3.4,6981,49.64745536618192
+PRD00140,Extended motivating firmware,Skincare,Charlotte Tilbury,1922.23,1034.61,345,4.8,9945,46.176576164142695
+PRD00141,De-engineered grid-enabled architecture,Tools & Brushes,Sephora Collection,1442.71,594.1,248,4.0,6493,58.820552987086806
+PRD00142,Fully-configurable holistic forecast,Fragrance,Maybelline,2941.87,1509.72,336,3.6,1276,48.681620873797954
+PRD00143,Diverse leadingedge moratorium,Men's Grooming,Plum,1975.26,1108.08,55,4.0,8150,43.90206858843899
+PRD00144,Triple-buffered exuding pricing structure,Men's Grooming,Forest Essentials,1156.28,712.45,153,3.1,5126,38.384301380288505
+PRD00145,Streamlined multi-tasking access,Skincare,Estee Lauder,3905.08,2551.31,362,4.1,8172,34.66689542851875
+PRD00146,Synchronized neutral framework,Makeup,Huda Beauty,1760.99,891.49,370,3.5,8152,49.37563529605506
+PRD00147,Switchable bi-directional challenge,Fragrance,The Body Shop,6424.43,2921.09,38,3.6,6229,54.53153042371074
+PRD00148,Fundamental bifurcated benchmark,Fragrance,Forest Essentials,3964.98,1728.45,144,3.7,6168,56.407094108923616
+PRD00149,User-friendly neutral collaboration,Fragrance,Charlotte Tilbury,6074.61,3868.02,108,4.0,6371,36.324801098342114
+PRD00150,Future-proofed executive portal,Makeup,Huda Beauty,1166.79,672.13,263,4.2,6891,42.39494681990761
+PRD00151,Expanded transitional Graphical User Interface,Nail Care,Huda Beauty,429.64,208.43,5,4.8,1761,51.48729168606274
+PRD00152,Expanded systemic productivity,Makeup,MAC,2355.24,1294.14,453,4.2,9504,45.052733479390625
+PRD00153,Fundamental motivating matrix,Fragrance,Charlotte Tilbury,2045.21,956.34,69,3.5,6986,53.240009583367964
+PRD00154,Function-based actuating array,Haircare,Estee Lauder,358.2,229.88,151,4.8,8434,35.823562255723054
+PRD00155,Sharable interactive focus group,Skincare,Maybelline,232.84,141.82,407,3.2,7489,39.09122143961519
+PRD00156,Balanced 24hour groupware,Skincare,Mamaearth,1236.8,835.11,334,4.6,2551,32.47816946959896
+PRD00157,Visionary clear-thinking productivity,Fragrance,L'Oreal,6337.38,4095.58,193,4.1,6316,35.37423982781529
+PRD00158,Fundamental cohesive support,Fragrance,L'Oreal,6616.96,3018.08,117,4.4,8915,54.38872231356998
+PRD00159,Organic neutral strategy,Haircare,Plum,1113.7,526.47,46,4.4,9765,52.72784412319296
+PRD00160,Optimized next generation access,Skincare,Estee Lauder,3534.33,1577.4,355,3.6,3744,55.369193029513376
+PRD00161,Customizable asynchronous solution,Fragrance,Mamaearth,4215.38,2260.63,260,3.1,2219,46.37185734144964
+PRD00162,Distributed needs-based alliance,Makeup,MAC,2206.06,1335.48,83,3.5,2832,39.46311523711957
+PRD00163,Multi-layered optimal neural-net,Nail Care,Mamaearth,410.05,222.23,37,3.8,9310,45.80417022314352
+PRD00164,Digitized intermediate capacity,Men's Grooming,MAC,1873.15,1216.02,235,3.8,1908,35.081547126498144
+PRD00165,Balanced fault-tolerant hierarchy,Makeup,Maybelline,1515.56,1032.86,75,3.8,2560,31.849613344242396
+PRD00166,Balanced heuristic database,Skincare,Forest Essentials,1534.02,877.98,319,4.6,9064,42.76606563147807
+PRD00167,Synergized dynamic secured line,Fragrance,Plum,6503.01,4161.02,290,3.3,2898,36.01393816094392
+PRD00168,Customer-focused heuristic time-frame,Skincare,Forest Essentials,1397.35,778.21,131,3.6,1065,44.308154721437
+PRD00169,Realigned incremental process improvement,Makeup,L'Oreal,906.4,584.61,294,4.4,6943,35.50198587819946
+PRD00170,User-friendly coherent encoding,Fragrance,MAC,4776.08,2342.25,22,3.9,9184,50.95873603457228
+PRD00171,Diverse context-sensitive installation,Fragrance,Nyx,3393.28,2273.06,449,4.1,3687,33.012896076952096
+PRD00172,Assimilated context-sensitive support,Men's Grooming,Plum,612.25,344.61,197,4.9,1202,43.71416904859126
+PRD00173,Managed zero tolerance installation,Haircare,Forest Essentials,802.83,354.68,14,4.8,5408,55.82128221416739
+PRD00174,Synchronized user-facing workforce,Nail Care,Charlotte Tilbury,1160.23,775.23,419,5.0,1120,33.1830757694595
+PRD00175,Fully-configurable encompassing complexity,Men's Grooming,Mamaearth,1472.56,932.98,288,3.1,2645,36.642309990764375
+PRD00176,Total bi-directional implementation,Nail Care,Charlotte Tilbury,1485.32,814.24,329,3.7,6028,45.180836452750924
+PRD00177,Automated methodical definition,Fragrance,L'Oreal,2663.79,1741.95,215,4.2,3228,34.606331580192126
+PRD00178,Exclusive logistical hardware,Skincare,Nyx,1171.75,639.67,323,4.4,4225,45.40900362705356
+PRD00179,Integrated discrete definition,Skincare,MAC,1542.71,894.05,419,4.1,2116,42.04678779550272
+PRD00180,Assimilated stable core,Tools & Brushes,Charlotte Tilbury,1688.24,1161.04,359,4.2,6166,31.22778751836232
+PRD00181,Open-architected full-range focus group,Tools & Brushes,MAC,1031.61,705.81,395,4.8,7783,31.581702387530168
+PRD00182,Cloned zero administration focus group,Nail Care,The Body Shop,1110.6,647.96,110,4.5,3531,41.65676211057085
+PRD00183,Monitored secondary migration,Makeup,MAC,1857.74,1255.14,132,4.8,5959,32.437262480217896
+PRD00184,Open-architected systematic monitoring,Tools & Brushes,Plum,1372.46,866.54,286,4.2,5109,36.86227649621847
+PRD00185,Managed 4thgeneration budgetary management,Tools & Brushes,Mamaearth,339.18,146.28,296,4.9,1792,56.87245710242349
+PRD00186,Fundamental context-sensitive paradigm,Skincare,MAC,1896.33,1318.81,109,3.4,3030,30.4546149668043
+PRD00187,Fundamental 5thgeneration benchmark,Tools & Brushes,Estee Lauder,1857.52,1227.76,54,3.5,2708,33.90326887462854
+PRD00188,Right-sized intermediate hardware,Men's Grooming,L'Oreal,882.75,550.2,201,4.6,4212,37.67204757858963
+PRD00189,Upgradable zero tolerance functionalities,Makeup,Sephora Collection,1286.7,558.79,243,4.1,7973,56.57185047019507
+PRD00190,Optional real-time migration,Makeup,Huda Beauty,823.42,415.08,417,4.8,6783,49.59073134002089
+PRD00191,Customizable human-resource orchestration,Men's Grooming,Maybelline,604.29,323.74,178,3.5,1990,46.426384682850944
+PRD00192,Ergonomic eco-centric analyzer,Fragrance,Estee Lauder,2993.08,1227.65,160,3.7,4757,58.98372245312521
+PRD00193,Triple-buffered intermediate ability,Tools & Brushes,Maybelline,596.17,276.51,48,3.4,3432,53.61893419662177
+PRD00194,Programmable national software,Tools & Brushes,Sephora Collection,467.59,245.2,475,4.1,6704,47.56089736735174
+PRD00195,Up-sized user-facing support,Makeup,Sephora Collection,739.27,364.45,477,4.5,8058,50.701367565300906
+PRD00196,Synchronized dedicated hierarchy,Makeup,Forest Essentials,1639.61,827.7,157,3.4,4524,49.51848305389696
+PRD00197,Optional asymmetric secured line,Nail Care,Sephora Collection,879.91,572.79,18,3.1,5490,34.903569683263065
+PRD00198,Managed regional functionalities,Tools & Brushes,Mamaearth,1015.92,566.19,475,4.0,5797,44.26824946846208
+PRD00199,Switchable bottom-line success,Haircare,Nyx,1577.64,679.8,263,4.7,8038,56.910321746406034
+PRD00200,Innovative motivating function,Skincare,Huda Beauty,1555.84,749.43,466,4.3,3451,51.83116515837104
+PRD00201,Synchronized incremental Graphic Interface,Nail Care,The Body Shop,1641.35,1138.57,287,4.4,832,30.63210162366345
+PRD00202,Open-architected tangible frame,Skincare,Nyx,1193.1,568.11,470,4.3,8519,52.38370631128991
+PRD00203,Reactive clear-thinking core,Fragrance,L'Oreal,2624.65,1679.71,66,4.8,3675,36.00251462099708
+PRD00204,Operative static implementation,Nail Care,Huda Beauty,628.73,270.25,95,5.0,9503,57.01652537655273
+PRD00205,Synergistic value-added conglomeration,Haircare,Plum,1740.25,1129.54,451,4.9,6612,35.09323373078581
+PRD00206,Seamless non-volatile framework,Haircare,Estee Lauder,931.51,463.14,465,3.0,8966,50.28072699165871
+PRD00207,Open-architected neutral ability,Makeup,Plum,1524.63,997.78,111,3.4,1308,34.555925044109074
+PRD00208,Innovative executive database,Tools & Brushes,Sephora Collection,958.56,640.13,302,4.2,3594,33.219621098314136
+PRD00209,Optional zero tolerance paradigm,Makeup,Estee Lauder,2407.98,1237.48,470,3.1,1555,48.60920771767208
+PRD00210,Robust solution-oriented Graphic Interface,Tools & Brushes,Maybelline,1323.47,691.94,221,3.7,7083,47.7177419964185
+PRD00211,Persistent leadingedge intranet,Tools & Brushes,Nyx,595.12,412.04,363,3.3,2679,30.76354348702782
+PRD00212,Synergistic didactic migration,Skincare,The Body Shop,1973.66,1068.38,223,3.9,3186,45.86808264848049
+PRD00213,Phased user-facing concept,Makeup,Maybelline,1122.42,698.72,449,4.3,7368,37.74879278701378
+PRD00214,Switchable attitude-oriented forecast,Haircare,Nyx,450.84,293.26,3,3.3,8996,34.95253304941886
+PRD00215,Profound stable productivity,Skincare,Plum,233.1,157.18,340,4.6,8232,32.569712569712564
+PRD00216,Secured full-range array,Men's Grooming,Mamaearth,693.3,392.58,152,4.0,1622,43.3751622674167
+PRD00217,Versatile disintermediate service-desk,Nail Care,Nyx,391.84,173.2,26,4.8,645,55.79828501429155
+PRD00218,Integrated directional workforce,Tools & Brushes,Huda Beauty,1517.93,721.35,236,4.3,8646,52.478045759685884
+PRD00219,Exclusive client-server algorithm,Tools & Brushes,MAC,1231.93,802.52,468,3.8,2681,34.85668828586041
+PRD00220,Balanced dynamic leverage,Nail Care,Mamaearth,959.66,485.75,309,4.5,2866,49.38311485317717
+PRD00221,Seamless zero administration archive,Haircare,Huda Beauty,362.61,228.91,28,3.8,5415,36.87157000634291
+PRD00222,Persevering intangible product,Makeup,L'Oreal,986.95,665.85,186,3.6,9442,32.53457621966665
+PRD00223,Re-engineered content-based structure,Haircare,Estee Lauder,1908.75,990.63,151,4.9,6212,48.100589390962675
+PRD00224,Total human-resource methodology,Makeup,Charlotte Tilbury,3193.14,1535.82,238,3.5,1762,51.90251601871512
+PRD00225,Open-architected dynamic circuit,Tools & Brushes,L'Oreal,1714.75,1121.32,364,3.3,153,34.607377168683485
+PRD00226,Streamlined system-worthy ability,Haircare,Nyx,1053.63,530.31,295,4.5,1240,49.66828962728852
+PRD00227,Versatile zero administration benchmark,Tools & Brushes,Maybelline,1468.87,851.19,24,3.5,1252,42.05137282400756
+PRD00228,Vision-oriented interactive definition,Nail Care,The Body Shop,204.21,140.97,101,4.2,2322,30.968121051858382
+PRD00229,Enhanced tangible model,Skincare,Huda Beauty,766.27,492.12,304,3.3,329,35.77720646769415
+PRD00230,Persistent actuating open architecture,Nail Care,Nyx,1443.01,802.88,11,4.1,8407,44.36074594077657
+PRD00231,Fully-configurable bottom-line knowledgebase,Tools & Brushes,Plum,1565.11,926.05,80,4.3,2421,40.831634837168
+PRD00232,Devolved maximized secured line,Haircare,MAC,1347.02,935.06,465,4.0,3993,30.583064839423322
+PRD00233,Progressive next generation policy,Makeup,Huda Beauty,292.87,176.01,287,4.4,4806,39.90166285382593
+PRD00234,Intuitive web-enabled intranet,Fragrance,Nyx,7996.12,4531.74,85,4.8,4430,43.3257629950526
+PRD00235,Seamless uniform middleware,Makeup,MAC,3940.97,1927.94,175,3.2,9018,51.079556555873296
+PRD00236,Optimized neutral knowledge user,Haircare,L'Oreal,1899.68,1030.13,477,3.1,3042,45.77349869451697
+PRD00237,Diverse value-added leverage,Nail Care,Nyx,774.38,502.32,272,4.3,3223,35.13262222681371
+PRD00238,Organized empowering system engine,Skincare,Charlotte Tilbury,2305.03,1005.39,97,4.8,2983,56.38278026750195
+PRD00239,Fully-configurable scalable focus group,Fragrance,Mamaearth,4646.19,2422.27,38,3.6,6640,47.86545535158915
+PRD00240,Visionary zero-defect model,Nail Care,Forest Essentials,1169.12,699.72,396,4.3,8684,40.14985630217599
+PRD00241,Pre-emptive responsive encoding,Tools & Brushes,MAC,1308.55,614.87,310,3.9,545,53.01134843911199
+PRD00242,Grass-roots leadingedge archive,Makeup,Estee Lauder,1574.44,1042.93,140,3.8,3810,33.75866974924418
+PRD00243,Universal executive encoding,Nail Care,L'Oreal,326.05,131.35,28,4.5,8436,59.71476767366969
+PRD00244,Future-proofed full-range functionalities,Tools & Brushes,MAC,1063.61,610.75,235,5.0,4361,42.5776365397091
+PRD00245,Quality-focused attitude-oriented challenge,Men's Grooming,The Body Shop,365.06,182.86,339,4.5,3760,49.90960390072864
+PRD00246,Distributed discrete info-mediaries,Tools & Brushes,Mamaearth,398.85,201.97,157,4.7,145,49.36191550708286
+PRD00247,Team-oriented coherent strategy,Skincare,Forest Essentials,620.49,256.03,192,4.8,2632,58.73744943512386
+PRD00248,Extended asymmetric instruction set,Skincare,MAC,1883.14,974.5,451,3.4,1828,48.25132491477002
+PRD00249,Open-source full-range moratorium,Haircare,The Body Shop,1615.42,689.5,197,5.0,7486,57.317601614440825
+PRD00250,Persistent intangible approach,Men's Grooming,MAC,1900.52,1026.7,332,5.0,7878,45.97794287879107
+PRD00251,Expanded intangible info-mediaries,Haircare,Maybelline,1984.1,931.54,147,4.7,5429,53.049745476538476
+PRD00252,Visionary optimal standardization,Nail Care,Maybelline,1293.93,716.58,329,3.1,824,44.61987897336023
+PRD00253,Ameliorated well-modulated orchestration,Nail Care,Estee Lauder,596.88,272.13,258,4.7,1796,54.40792119018898
+PRD00254,Multi-tiered mission-critical ability,Haircare,Mamaearth,1333.6,619.99,8,4.9,1913,53.51004799040192
+PRD00255,Multi-channeled exuding system engine,Men's Grooming,Forest Essentials,1145.06,547.42,418,4.5,7312,52.1928981887412
+PRD00256,Networked intangible monitoring,Tools & Brushes,Charlotte Tilbury,477.01,307.55,485,4.2,892,35.525460682165985
+PRD00257,User-friendly user-facing moratorium,Skincare,Maybelline,1166.55,674.13,397,4.7,1290,42.211649736402215
+PRD00258,Robust directional matrix,Men's Grooming,L'Oreal,1779.43,853.56,475,4.0,1218,52.03183041760564
+PRD00259,Face-to-face encompassing Internet solution,Men's Grooming,L'Oreal,1920.17,1264.7,8,3.7,9752,34.13604003812162
+PRD00260,Pre-emptive 4thgeneration info-mediaries,Fragrance,MAC,5305.14,2260.5,471,3.5,4133,57.390379895723775
+PRD00261,Mandatory static service-desk,Skincare,Charlotte Tilbury,2409.14,1486.5,89,4.1,8228,38.297483749387744
+PRD00262,Open-architected uniform concept,Haircare,Forest Essentials,596.33,360.77,452,5.0,5233,39.50161823151611
+PRD00263,Persistent clear-thinking process improvement,Men's Grooming,Huda Beauty,1091.26,593.84,348,4.8,1591,45.58217106830636
+PRD00264,Public-key 4thgeneration infrastructure,Men's Grooming,Charlotte Tilbury,1391.8,783.77,460,3.5,9477,43.68659290127892
+PRD00265,Reverse-engineered non-volatile protocol,Men's Grooming,Maybelline,1138.27,751.77,91,4.7,1704,33.955037029878675
+PRD00266,Assimilated attitude-oriented project,Haircare,L'Oreal,801.22,377.86,180,4.4,4286,52.83941988467586
+PRD00267,Optimized client-driven Local Area Network,Men's Grooming,Charlotte Tilbury,1458.18,666.05,132,4.8,9017,54.32319741047059
+PRD00268,Enterprise-wide actuating firmware,Makeup,Forest Essentials,1037.85,688.84,425,3.3,6506,33.62817362817362
+PRD00269,Multi-tiered fresh-thinking data-warehouse,Men's Grooming,MAC,611.53,411.32,81,4.6,8780,32.73919513351757
+PRD00270,Persevering fresh-thinking Graphical User Interface,Men's Grooming,Plum,1113.44,447.51,223,3.2,9882,59.80834171576376
+PRD00271,Virtual homogeneous focus group,Skincare,Maybelline,1966.14,1159.12,222,3.8,4543,41.04590720904921
+PRD00272,Versatile intangible extranet,Men's Grooming,Plum,1171.97,742.98,325,3.6,5352,36.604179287865726
+PRD00273,Configurable methodical adapter,Haircare,Nyx,1933.39,971.65,59,3.4,5084,49.74371440837079
+PRD00274,User-friendly needs-based application,Men's Grooming,Maybelline,1619.85,732.38,483,3.1,1040,54.78717165169614
+PRD00275,Monitored directional projection,Skincare,MAC,4198.45,2571.85,373,3.7,4569,38.74286939227572
+PRD00276,Cloned zero-defect projection,Nail Care,Maybelline,334.45,219.31,269,4.9,8476,34.426670653311405
+PRD00277,Balanced web-enabled algorithm,Fragrance,The Body Shop,4675.75,2778.67,435,4.5,5126,40.572742340800936
+PRD00278,Fully-configurable dedicated adapter,Haircare,Estee Lauder,318.13,205.65,366,4.0,9645,35.356615220193
+PRD00279,Secured coherent encoding,Men's Grooming,Nyx,1043.37,712.93,98,3.9,38,31.67045247611106
+PRD00280,De-engineered methodical secured line,Haircare,Huda Beauty,1148.64,744.06,74,3.4,3155,35.222524028416224
+PRD00281,Customizable non-volatile data-warehouse,Tools & Brushes,Forest Essentials,1378.12,664.22,336,4.9,988,51.80245551911299
+PRD00282,Persistent tangible extranet,Nail Care,Mamaearth,1898.51,998.46,442,4.9,1682,47.408230665100525
+PRD00283,Visionary holistic concept,Haircare,MAC,693.59,482.18,256,3.6,933,30.480543260427634
+PRD00284,Robust real-time synergy,Makeup,Nyx,613.92,284.82,319,4.7,791,53.606333072713056
+PRD00285,Universal bifurcated time-frame,Skincare,Sephora Collection,863.35,569.21,207,4.1,5179,34.06961255574216
+PRD00286,Diverse fault-tolerant benchmark,Haircare,MAC,533.95,352.72,308,3.3,1050,33.941380279052346
+PRD00287,Reduced 4thgeneration function,Makeup,Sephora Collection,1720.61,1081.07,386,4.6,6059,37.16937597712439
+PRD00288,Re-engineered systematic implementation,Fragrance,The Body Shop,2195.16,1484.48,386,3.4,526,32.37486105796388
+PRD00289,Object-based transitional customer loyalty,Nail Care,The Body Shop,1066.74,464.24,272,4.2,1875,56.480491966177325
+PRD00290,Compatible optimizing solution,Fragrance,Sephora Collection,4581.84,2108.37,443,3.1,5109,53.984207218060874
+PRD00291,Self-enabling dynamic benchmark,Tools & Brushes,Estee Lauder,786.67,453.97,71,3.6,3788,42.29219367714543
+PRD00292,Total zero administration framework,Fragrance,Sephora Collection,2897.48,1562.84,477,3.8,1389,46.06209533801787
+PRD00293,Synergized radical workforce,Skincare,Nyx,1954.46,1205.05,10,4.4,2043,38.343583393878625
+PRD00294,Decentralized non-volatile toolset,Makeup,Charlotte Tilbury,4229.48,1742.06,213,4.5,9768,58.811485099823145
+PRD00295,Balanced grid-enabled monitoring,Fragrance,MAC,3452.27,2402.78,159,3.0,2720,30.399997682684145
+PRD00296,Optimized stable hub,Tools & Brushes,Mamaearth,1207.37,486.49,352,4.0,1949,59.70663508286606
+PRD00297,Cloned motivating project,Nail Care,Charlotte Tilbury,259.77,110.03,405,3.6,7014,57.64329984216807
+PRD00298,Mandatory 24/7 instruction set,Nail Care,Charlotte Tilbury,561.55,341.4,142,3.4,9078,39.203988959130974
+PRD00299,Pre-emptive bi-directional Internet solution,Nail Care,Maybelline,1406.69,964.24,316,4.4,1925,31.45326973249259
+PRD00300,Multi-lateral scalable knowledgebase,Haircare,Forest Essentials,1270.6,743.28,222,4.1,8907,41.501652762474414
+PRD00301,Triple-buffered coherent Internet solution,Makeup,Huda Beauty,1767.74,1085.79,317,4.6,8442,38.57750574179461
+PRD00302,Enhanced upward-trending model,Haircare,Sephora Collection,1071.92,641.27,207,4.1,21,40.1755728039406
+PRD00303,Streamlined encompassing pricing structure,Haircare,Huda Beauty,1014.17,601.48,296,3.3,4109,40.69238884999556
+PRD00304,Public-key zero-defect matrices,Men's Grooming,Estee Lauder,346.93,145.06,86,4.3,1560,58.187530625774656
+PRD00305,Persistent intermediate superstructure,Nail Care,Nyx,1769.21,824.03,54,3.9,4780,53.42384454078374
+PRD00306,Reverse-engineered encompassing Graphic Interface,Tools & Brushes,Nyx,527.81,336.17,182,3.1,7979,36.308520111403716
+PRD00307,Fully-configurable background focus group,Nail Care,Forest Essentials,1199.65,738.7,149,3.7,8503,38.423706914516735
+PRD00308,Organized dynamic system engine,Haircare,Forest Essentials,1954.63,1163.19,201,3.8,6236,40.49052761903788
+PRD00309,Persistent non-volatile pricing structure,Nail Care,Nyx,953.12,439.46,390,3.9,7005,53.89247943595771
+PRD00310,Synchronized homogeneous Graphical User Interface,Tools & Brushes,L'Oreal,1929.4,1012.5,23,3.9,9579,47.52254586918213
+PRD00311,Assimilated modular Graphic Interface,Skincare,Forest Essentials,1581.9,872.35,49,4.7,4703,44.85428914596372
+PRD00312,Enterprise-wide mobile data-warehouse,Nail Care,Forest Essentials,1258.51,514.5,353,4.0,9633,59.11832246068764
+PRD00313,Multi-channeled empowering Graphical User Interface,Nail Care,Charlotte Tilbury,1627.32,970.7,242,4.2,9461,40.34977754836172
+PRD00314,Grass-roots radical standardization,Skincare,Sephora Collection,846.47,436.06,17,4.3,2958,48.48488428414474
+PRD00315,Grass-roots next generation access,Tools & Brushes,Nyx,624.43,395.14,99,4.8,9131,36.719888538346964
+PRD00316,Programmable content-based artificial intelligence,Fragrance,Mamaearth,4237.09,2346.44,292,4.7,4648,44.621426497903045
+PRD00317,Front-line uniform installation,Men's Grooming,MAC,645.02,426.5,110,4.2,2278,33.87801928622368
+PRD00318,Pre-emptive next generation task-force,Haircare,Nyx,846.62,489.25,325,4.3,8219,42.211381729701635
+PRD00319,Front-line system-worthy leverage,Skincare,Forest Essentials,664.64,396.8,448,4.5,7062,40.298507462686565
+PRD00320,Stand-alone transitional matrix,Men's Grooming,Sephora Collection,1016.82,478.73,194,3.9,5724,52.918904034145676
+PRD00321,Organized 3rdgeneration array,Tools & Brushes,Huda Beauty,806.61,523.22,256,3.9,5895,35.13345978849753
+PRD00322,Implemented directional initiative,Haircare,Plum,1310.86,802.29,63,3.7,9499,38.79666783638222
+PRD00323,Team-oriented dynamic function,Fragrance,Plum,2220.03,1378.46,484,4.1,3568,37.908046287662785
+PRD00324,Switchable optimal hub,Nail Care,Maybelline,1469.69,784.69,366,4.7,619,46.60846845253081
+PRD00325,Phased neutral moderator,Tools & Brushes,Plum,1171.83,480.75,333,3.1,9508,58.97442461790533
+PRD00326,Monitored interactive synergy,Men's Grooming,Charlotte Tilbury,1885.89,776.62,118,3.4,5178,58.8194433397494
+PRD00327,Reactive full-range help-desk,Skincare,Huda Beauty,769.08,424.66,205,4.4,8467,44.783377541998235
+PRD00328,Total logistical flexibility,Makeup,Nyx,1975.93,1362.48,298,3.0,7473,31.046140298492357
+PRD00329,Integrated eco-centric emulation,Tools & Brushes,Huda Beauty,1951.58,1120.27,183,4.0,3249,42.59676774715871
+PRD00330,Decentralized uniform core,Nail Care,Sephora Collection,816.78,457.13,150,3.1,1969,44.03266485467323
+PRD00331,Intuitive bottom-line synergy,Haircare,Estee Lauder,563.34,339.15,497,3.4,9206,39.79657045478752
+PRD00332,Public-key well-modulated solution,Men's Grooming,Maybelline,1410.68,752.07,4,4.9,1198,46.687413162446475
+PRD00333,Enterprise-wide content-based data-warehouse,Nail Care,Nyx,1446.73,942.45,217,3.7,6257,34.8565385386354
+PRD00334,User-centric mission-critical focus group,Skincare,Maybelline,639.47,415.18,302,4.1,986,35.074358453093964
+PRD00335,Up-sized optimizing task-force,Skincare,MAC,4758.32,2887.62,288,4.2,3124,39.31429580187966
+PRD00336,Progressive radical forecast,Makeup,Maybelline,1400.55,802.73,445,4.3,5105,42.68465959801506
+PRD00337,Cross-platform content-based frame,Fragrance,Sephora Collection,5629.72,2789.15,160,3.8,6924,50.45668345850238
+PRD00338,Focused high-level conglomeration,Men's Grooming,Estee Lauder,1608.29,916.9,488,3.2,3173,42.98913753116664
+PRD00339,Innovative 24/7 strategy,Fragrance,Forest Essentials,3962.2,2378.42,453,4.8,1000,39.97223764575236
+PRD00340,Public-key clear-thinking focus group,Nail Care,Sephora Collection,770.95,509.35,128,3.2,9013,33.932161618782025
+PRD00341,Balanced actuating neural-net,Skincare,Charlotte Tilbury,3771.76,1880.28,64,3.7,4806,50.148471800962945
+PRD00342,Implemented tangible capacity,Nail Care,Forest Essentials,1214.19,624.25,92,3.9,8927,48.587123926238895
+PRD00343,Sharable web-enabled matrix,Fragrance,Forest Essentials,4239.51,1984.86,473,4.2,7117,53.18185356326558
+PRD00344,Customer-focused 24/7 orchestration,Skincare,L'Oreal,1315.08,708.89,2,4.1,6471,46.09529458283907
+PRD00345,Horizontal methodical matrices,Nail Care,Charlotte Tilbury,1134.35,616.81,116,4.6,4760,45.62436637722044
+PRD00346,Organic global contingency,Makeup,Estee Lauder,2830.68,1470.96,292,3.5,8234,48.03510110644791
+PRD00347,Business-focused eco-centric matrices,Men's Grooming,Forest Essentials,1576.79,1015.29,497,4.4,6570,35.610322236949756
+PRD00348,Customizable asymmetric initiative,Skincare,L'Oreal,232.82,106.8,335,4.3,5243,54.12765226355124
+PRD00349,Pre-emptive asynchronous orchestration,Men's Grooming,Charlotte Tilbury,1918.39,1144.14,50,3.1,140,40.35936384155463
+PRD00350,Self-enabling systemic application,Tools & Brushes,Plum,832.92,358.51,380,4.2,8564,56.957450895644236
+PRD00351,Distributed coherent workforce,Makeup,Mamaearth,712.77,350.82,238,4.1,7311,50.78075676585715
+PRD00352,Re-contextualized exuding artificial intelligence,Skincare,Estee Lauder,1813.69,1115.95,1,3.5,6787,38.47074196803202
+PRD00353,Fully-configurable bottom-line open architecture,Fragrance,L'Oreal,6939.04,3863.27,262,4.4,7052,44.32558394244737
+PRD00354,Virtual intangible portal,Men's Grooming,Plum,532.25,260.05,240,4.1,6441,51.141380930014094
+PRD00355,Right-sized regional definition,Nail Care,Mamaearth,1851.95,976.64,373,4.6,9600,47.26423499554524
+PRD00356,Vision-oriented multi-state implementation,Tools & Brushes,Sephora Collection,872.32,486.71,46,4.9,7285,44.20510821716802
+PRD00357,Organized leadingedge framework,Haircare,Plum,1127.32,651.66,25,3.4,9,42.19387574069475
+PRD00358,Reverse-engineered interactive function,Tools & Brushes,Charlotte Tilbury,514.59,261.53,169,4.8,4815,49.17701471074059
+PRD00359,Re-contextualized regional approach,Tools & Brushes,Forest Essentials,1201.95,572.96,67,3.5,6674,52.3307957901743
+PRD00360,Seamless user-facing attitude,Men's Grooming,Mamaearth,1732.11,1041.74,344,3.2,3040,39.857168424638154
+PRD00361,Virtual demand-driven product,Fragrance,L'Oreal,4543.67,2026.0,48,4.5,1249,55.41049416000722
+PRD00362,Extended empowering protocol,Nail Care,Plum,1051.21,589.31,149,3.0,987,43.93984075493955
+PRD00363,Configurable cohesive encoding,Fragrance,Nyx,3237.12,1914.39,456,3.8,6652,40.86132117437722
+PRD00364,Enhanced neutral archive,Men's Grooming,Maybelline,305.22,135.07,319,3.3,9769,55.746674529847326
+PRD00365,Diverse 24hour installation,Men's Grooming,Huda Beauty,970.76,597.29,240,3.0,2349,38.47191890889612
+PRD00366,Organized system-worthy policy,Haircare,Mamaearth,387.4,239.14,41,4.8,6764,38.27052142488384
+PRD00367,Phased explicit alliance,Fragrance,Huda Beauty,2476.52,1054.25,352,4.2,72,57.430184290859756
+PRD00368,Focused executive strategy,Skincare,Nyx,782.07,366.01,424,4.2,1804,53.19984144641784
+PRD00369,Horizontal tangible knowledgebase,Fragrance,Estee Lauder,5114.36,2149.48,4,3.1,4255,57.97167191984921
+PRD00370,Compatible systemic emulation,Nail Care,Nyx,1172.02,778.25,49,4.4,7979,33.5975495298715
+PRD00371,Fundamental zero tolerance utilization,Skincare,Nyx,783.8,391.82,325,3.1,5291,50.01020668537892
+PRD00372,Self-enabling optimizing protocol,Haircare,The Body Shop,1391.31,789.34,353,3.9,4211,43.26641798017695
+PRD00373,Exclusive interactive budgetary management,Tools & Brushes,Estee Lauder,308.26,175.3,35,4.9,3374,43.13242068383831
+PRD00374,Quality-focused directional project,Skincare,L'Oreal,561.68,314.96,445,3.8,3083,43.92536675687224
+PRD00375,Distributed encompassing circuit,Skincare,Forest Essentials,825.63,494.94,467,3.9,236,40.05305039787798
+PRD00376,Compatible analyzing concept,Nail Care,L'Oreal,415.69,287.76,117,5.0,8555,30.775337390844143
+PRD00377,Integrated radical synergy,Nail Care,Maybelline,638.58,384.09,83,4.2,7121,39.85248520154093
+PRD00378,Re-contextualized executive intranet,Makeup,Forest Essentials,1618.22,1067.07,271,4.0,9715,34.05902782069188
+PRD00379,Decentralized maximized solution,Fragrance,The Body Shop,6252.47,2568.81,480,3.5,9793,58.91527668265502
+PRD00380,Innovative tangible initiative,Tools & Brushes,Plum,885.64,446.27,248,4.1,5962,49.61045119913283
+PRD00381,Future-proofed motivating moratorium,Fragrance,MAC,6951.72,3364.01,153,4.2,4406,51.60895433072679
+PRD00382,Proactive leadingedge artificial intelligence,Skincare,Forest Essentials,491.18,312.33,142,5.0,8435,36.41231320493506
+PRD00383,Right-sized 6thgeneration Internet solution,Fragrance,Sephora Collection,3251.06,2208.05,41,4.1,5548,32.082151667456145
+PRD00384,User-centric fresh-thinking portal,Nail Care,MAC,885.12,587.18,157,4.4,3138,33.660972523499645
+PRD00385,Function-based 4thgeneration array,Men's Grooming,Sephora Collection,1622.05,797.08,72,3.6,7842,50.8597145587374
+PRD00386,Focused systematic orchestration,Fragrance,Plum,3041.15,1850.49,465,4.9,6097,39.151636716373744
+PRD00387,Reverse-engineered 3rdgeneration task-force,Makeup,The Body Shop,1353.75,875.53,280,4.0,4259,35.325577100646356
+PRD00388,Synergistic encompassing orchestration,Haircare,Forest Essentials,1291.47,570.52,335,4.5,2530,55.82398352265249
+PRD00389,Balanced well-modulated system engine,Men's Grooming,Forest Essentials,917.59,407.33,116,3.2,2964,55.608714131583824
+PRD00390,Enhanced methodical model,Tools & Brushes,Charlotte Tilbury,246.46,108.58,67,3.2,7179,55.944169439259916
+PRD00391,Streamlined leadingedge focus group,Nail Care,Mamaearth,1938.48,1026.91,140,4.9,5777,47.02498865090173
+PRD00392,Enterprise-wide optimal Internet solution,Men's Grooming,Sephora Collection,699.95,458.77,159,3.4,4349,34.456746910493614
+PRD00393,Sharable mobile array,Skincare,Plum,1284.6,654.42,286,3.1,6488,49.05651564689397
+PRD00394,Phased grid-enabled installation,Skincare,Nyx,304.69,212.82,252,4.2,8648,30.15195772752634
+PRD00395,Managed fresh-thinking secured line,Fragrance,Plum,4582.02,2067.41,148,3.2,9074,54.87994378025412
+PRD00396,Customer-focused cohesive groupware,Makeup,Forest Essentials,519.98,315.88,96,4.0,1638,39.25150967344898
+PRD00397,Open-source system-worthy methodology,Haircare,Huda Beauty,612.01,287.52,379,3.6,9011,53.02037548406072
+PRD00398,Horizontal stable initiative,Nail Care,Forest Essentials,1380.3,903.28,177,3.3,7870,34.559153807143375
+PRD00399,Virtual neutral alliance,Nail Care,L'Oreal,1009.61,462.79,6,4.1,1549,54.16150790899456
+PRD00400,Persevering background functionalities,Men's Grooming,Plum,518.4,267.56,132,3.0,4481,48.38734567901234
+PRD00401,Function-based fresh-thinking budgetary management,Skincare,Sephora Collection,440.85,231.7,229,3.5,6793,47.44244073948056
+PRD00402,Visionary impactful migration,Tools & Brushes,MAC,1425.75,651.44,388,3.4,6356,54.308960196387865
+PRD00403,Adaptive stable moratorium,Fragrance,Sephora Collection,7005.82,4124.95,180,4.6,4268,41.12109645980057
+PRD00404,Persistent incremental application,Tools & Brushes,Huda Beauty,276.74,141.53,496,4.1,4798,48.85813398858134
+PRD00405,Ergonomic multi-state hierarchy,Makeup,Estee Lauder,3247.67,1558.25,116,4.0,5827,52.019447788722374
+PRD00406,Secured web-enabled methodology,Nail Care,Forest Essentials,1756.39,830.85,81,4.0,9651,52.69558583230376
+PRD00407,Self-enabling leadingedge task-force,Skincare,Plum,1747.22,904.57,41,4.8,4200,48.228042261421
+PRD00408,Business-focused demand-driven flexibility,Skincare,MAC,1857.52,1110.07,424,4.4,571,40.2391360523709
+PRD00409,Reactive clear-thinking forecast,Haircare,Forest Essentials,337.55,163.31,241,3.1,8123,51.619019404532665
+PRD00410,Organic tangible matrix,Haircare,Maybelline,1606.11,1040.02,246,4.3,6869,35.246029225893615
+PRD00411,Decentralized 4thgeneration product,Fragrance,The Body Shop,5820.02,3399.94,443,3.9,7340,41.58198769076395
+PRD00412,Robust disintermediate strategy,Haircare,Forest Essentials,470.3,292.17,448,3.9,9223,37.87582394216457
+PRD00413,Diverse fault-tolerant neural-net,Haircare,Forest Essentials,275.01,117.0,42,4.3,8599,57.456092505727064
+PRD00414,Advanced neutral installation,Haircare,Estee Lauder,389.66,160.02,147,4.5,365,58.933429143355745
+PRD00415,Cross-group directional budgetary management,Fragrance,MAC,7949.53,5494.91,210,4.3,8754,30.877548735585624
+PRD00416,Persistent bottom-line project,Nail Care,Mamaearth,513.4,220.51,349,4.7,5439,57.049084534476044
+PRD00417,Distributed modular structure,Makeup,The Body Shop,963.73,409.38,367,4.9,1246,57.52129745883183
+PRD00418,Implemented multimedia strategy,Skincare,Huda Beauty,1608.47,753.33,328,3.8,9154,53.164808793449666
+PRD00419,Future-proofed intangible matrices,Makeup,Huda Beauty,418.5,244.61,77,3.1,8569,41.55077658303464
+PRD00420,Phased dynamic knowledgebase,Makeup,MAC,3173.89,2122.52,265,4.6,8843,33.12559666529086
+PRD00421,Reactive client-server info-mediaries,Skincare,Maybelline,1053.8,457.55,268,4.2,3983,56.58094515088252
+PRD00422,Ergonomic radical migration,Men's Grooming,MAC,1661.19,991.63,10,3.1,9127,40.30604566605867
+PRD00423,User-friendly client-driven architecture,Tools & Brushes,L'Oreal,1277.36,547.35,487,3.9,6267,57.14990292478236
+PRD00424,Grass-roots zero administration utilization,Skincare,L'Oreal,899.58,404.0,499,3.5,685,55.090153182596325
+PRD00425,Operative global toolset,Fragrance,Huda Beauty,2076.29,1448.68,121,4.6,38,30.227473040856523
+PRD00426,Profit-focused encompassing ability,Makeup,Sephora Collection,1723.73,1164.68,17,4.3,7165,32.432573546901196
+PRD00427,Horizontal uniform framework,Skincare,Plum,1028.97,671.51,359,4.1,9951,34.739593962894936
+PRD00428,Reverse-engineered optimal protocol,Nail Care,Nyx,519.37,292.67,234,3.5,7003,43.64903633247973
+PRD00429,Pre-emptive coherent knowledge user,Men's Grooming,The Body Shop,277.71,124.82,28,4.4,6579,55.05383313528501
+PRD00430,Public-key mission-critical hardware,Skincare,Sephora Collection,1672.01,775.9,498,3.3,8652,53.594775150866326
+PRD00431,Managed neutral task-force,Tools & Brushes,Charlotte Tilbury,944.15,592.41,352,4.0,8894,37.25467351586083
+PRD00432,Quality-focused homogeneous knowledgebase,Nail Care,Estee Lauder,390.68,174.03,29,4.7,9496,55.45459199344732
+PRD00433,Inverse content-based standardization,Men's Grooming,L'Oreal,1570.02,703.4,361,4.1,6272,55.198022955121594
+PRD00434,Front-line object-oriented info-mediaries,Haircare,Estee Lauder,1535.08,1019.96,387,3.2,5343,33.55655731297391
+PRD00435,Focused zero-defect installation,Tools & Brushes,MAC,1783.67,1065.33,472,4.1,3967,40.27314469604804
+PRD00436,Balanced foreground synergy,Haircare,Sephora Collection,1667.21,974.48,65,3.7,5132,41.550254616994856
+PRD00437,Phased tertiary workforce,Nail Care,Forest Essentials,1169.65,651.79,233,4.5,3083,44.27478305475998
+PRD00438,Multi-tiered human-resource protocol,Fragrance,Charlotte Tilbury,6474.4,2983.04,417,4.5,2634,53.92561472877796
+PRD00439,Streamlined coherent methodology,Skincare,Estee Lauder,4146.93,2706.25,69,4.8,1124,34.740880603241436
+PRD00440,Automated clear-thinking middleware,Tools & Brushes,Charlotte Tilbury,424.49,218.87,131,4.4,1013,48.43930363495018
+PRD00441,Reverse-engineered full-range attitude,Men's Grooming,Huda Beauty,1267.48,655.87,468,3.0,4966,48.254015842459054
+PRD00442,Organic bandwidth-monitored moderator,Skincare,Estee Lauder,1511.26,885.41,259,3.4,5036,41.412463771951884
+PRD00443,Persevering 24/7 success,Nail Care,Nyx,367.38,211.78,3,4.0,3586,42.3539659208449
+PRD00444,Digitized incremental projection,Men's Grooming,Huda Beauty,316.74,181.81,54,4.4,3959,42.59960851171308
+PRD00445,Distributed asynchronous leverage,Tools & Brushes,Estee Lauder,1286.28,775.55,81,4.2,3390,39.70597381596542
+PRD00446,Fundamental global process improvement,Men's Grooming,Sephora Collection,338.7,141.43,108,4.5,5433,58.243283141423085
+PRD00447,Team-oriented hybrid projection,Men's Grooming,MAC,1473.83,938.21,191,4.0,5469,36.342047590291955
+PRD00448,Configurable full-range service-desk,Haircare,Mamaearth,790.75,419.26,145,3.7,1136,46.97944988934556
+PRD00449,Public-key homogeneous functionalities,Fragrance,Huda Beauty,5589.35,3469.3,458,4.5,5237,37.9301707711988
+PRD00450,Self-enabling transitional task-force,Haircare,Estee Lauder,1356.62,714.09,259,4.0,2010,47.362562839999406
+PRD00451,Pre-emptive needs-based alliance,Tools & Brushes,Huda Beauty,1434.64,1000.43,123,3.8,3471,30.26612948196064
+PRD00452,Secured asymmetric encoding,Haircare,MAC,565.29,322.02,137,3.7,5068,43.034548638751794
+PRD00453,Self-enabling systemic forecast,Men's Grooming,Forest Essentials,1460.45,840.85,117,3.5,3920,42.425279879489196
+PRD00454,Focused value-added array,Men's Grooming,Plum,1873.31,1189.13,402,3.5,5017,36.522518963759325
+PRD00455,Optional bandwidth-monitored task-force,Makeup,Forest Essentials,1770.91,1155.66,420,4.0,8895,34.74202528643466
+PRD00456,Sharable tertiary attitude,Haircare,Huda Beauty,1069.34,470.56,259,3.1,7462,55.99528681242636
+PRD00457,Organic composite solution,Men's Grooming,Plum,1093.63,580.78,312,3.0,685,46.89428783043626
+PRD00458,Innovative 4thgeneration analyzer,Nail Care,L'Oreal,1298.41,572.09,30,4.8,6868,55.93918715967992
+PRD00459,Inverse analyzing frame,Fragrance,L'Oreal,2413.75,1006.81,413,3.1,4998,58.288555152770584
+PRD00460,Multi-channeled holistic Internet solution,Nail Care,Mamaearth,644.56,433.07,119,4.9,2014,32.81153034628273
+PRD00461,Digitized dynamic moderator,Nail Care,Nyx,1009.53,639.05,43,3.3,5347,36.69826552950383
+PRD00462,Open-source non-volatile software,Tools & Brushes,Mamaearth,260.5,109.1,249,4.1,689,58.119001919385795
+PRD00463,Enterprise-wide composite conglomeration,Men's Grooming,Plum,939.97,473.94,126,3.5,671,49.57924189069864
+PRD00464,Configurable reciprocal implementation,Fragrance,Forest Essentials,5982.74,4122.22,142,4.8,1449,31.098125607999005
+PRD00465,Secured systemic encoding,Men's Grooming,Charlotte Tilbury,1690.16,1075.47,141,4.5,2361,36.36874615421025
+PRD00466,Proactive optimal circuit,Tools & Brushes,Nyx,1963.19,870.65,86,3.4,1938,55.65126146730576
+PRD00467,Focused maximized productivity,Haircare,Maybelline,755.66,516.95,395,3.7,8616,31.58960379006431
+PRD00468,Function-based logistical extranet,Men's Grooming,Estee Lauder,239.66,147.63,382,3.5,597,38.40023366435784
+PRD00469,Synchronized 24/7 website,Haircare,Plum,1210.2,674.1,60,3.5,6171,44.298463063956376
+PRD00470,Persistent executive service-desk,Skincare,Plum,1501.07,630.9,85,4.1,1633,57.969981413258544
+PRD00471,Quality-focused cohesive archive,Tools & Brushes,Sephora Collection,347.11,186.57,64,3.9,1537,46.25046815130651
+PRD00472,Organic grid-enabled parallelism,Nail Care,Forest Essentials,1395.54,648.68,329,3.9,3750,53.517634750705824
+PRD00473,Innovative scalable interface,Haircare,MAC,1181.78,494.79,423,3.2,4666,58.13180118126894
+PRD00474,Team-oriented eco-centric knowledgebase,Fragrance,The Body Shop,4755.44,1976.3,318,4.0,2324,58.44127988156721
+PRD00475,Innovative dedicated info-mediaries,Skincare,Plum,496.47,247.77,365,4.5,5774,50.0936612484138
+PRD00476,Polarized bi-directional encoding,Skincare,The Body Shop,568.79,377.3,213,3.3,781,33.66620369556426
+PRD00477,Multi-tiered object-oriented help-desk,Men's Grooming,Nyx,629.83,337.19,57,4.5,4976,46.463331375132974
+PRD00478,Re-engineered explicit standardization,Haircare,Nyx,248.9,104.43,253,3.7,9259,58.04339092004821
+PRD00479,Implemented 3rdgeneration protocol,Tools & Brushes,Charlotte Tilbury,1169.66,642.55,261,3.7,6744,45.06523263170495
+PRD00480,Object-based even-keeled access,Haircare,Mamaearth,915.29,391.76,196,4.9,2551,57.19826503075528
+PRD00481,Re-contextualized systemic time-frame,Makeup,Mamaearth,536.1,229.56,475,4.5,8676,57.179630665920534
+PRD00482,User-friendly actuating portal,Skincare,Estee Lauder,3721.04,2379.14,46,3.4,2285,36.06249865628964
+PRD00483,User-friendly modular forecast,Skincare,Charlotte Tilbury,3365.6,1505.72,467,4.1,2822,55.261468980270976
+PRD00484,Vision-oriented discrete portal,Fragrance,Plum,5680.84,2891.15,282,3.6,4135,49.10699826082058
+PRD00485,Multi-channeled directional productivity,Tools & Brushes,Maybelline,1112.69,644.73,7,4.8,687,42.056637518086795
+PRD00486,Ergonomic regional extranet,Nail Care,Plum,473.79,252.1,453,4.9,5906,46.79077228307901
+PRD00487,Synergistic web-enabled success,Nail Care,Charlotte Tilbury,1788.35,1146.48,301,3.6,5248,35.8917437861716
+PRD00488,Visionary stable software,Fragrance,Plum,4506.57,3133.11,20,4.5,7329,30.476837151092727
+PRD00489,Devolved responsive attitude,Men's Grooming,MAC,498.72,331.44,222,4.3,3711,33.541867179980756
+PRD00490,Self-enabling secondary analyzer,Makeup,Nyx,222.69,126.47,352,3.1,7833,43.20804706093673
+PRD00491,Integrated zero tolerance intranet,Skincare,Forest Essentials,342.93,212.43,188,3.7,264,38.05441343714461
+PRD00492,Automated optimal hierarchy,Nail Care,Maybelline,1674.31,941.36,210,4.5,7544,43.77624215348412
+PRD00493,Upgradable clear-thinking array,Haircare,Huda Beauty,1048.1,677.59,363,3.6,9346,35.3506344814426
+PRD00494,Implemented fresh-thinking synergy,Tools & Brushes,The Body Shop,1783.68,994.63,495,4.4,3831,44.23719501255831
+PRD00495,Operative context-sensitive customer loyalty,Fragrance,Mamaearth,2523.08,1553.52,162,3.3,6450,38.42763606385846
+PRD00496,De-engineered zero tolerance moratorium,Tools & Brushes,The Body Shop,1010.63,631.29,440,3.9,9087,37.53500291897134
+PRD00497,Multi-lateral multi-tasking middleware,Fragrance,Charlotte Tilbury,4114.25,2684.28,138,4.7,9122,34.756516983654365
+PRD00498,Future-proofed composite extranet,Tools & Brushes,The Body Shop,256.01,159.18,417,3.7,9127,37.822741299167994
+PRD00499,Polarized explicit synergy,Haircare,Charlotte Tilbury,206.87,125.05,453,4.7,6144,39.55140909750085
+PRD00500,Mandatory bifurcated Local Area Network,Fragrance,Nyx,7022.25,3397.24,190,3.7,441,51.62177364804729
